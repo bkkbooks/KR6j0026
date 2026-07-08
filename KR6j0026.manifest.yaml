@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6j0026/v1
+canonical_location: https://kanripo.org/bkk/KR6j0026/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0026_001.yaml, hash: 'sha256:741d7b68bb06d5ee7773e8a3fb464543194a6a5f0867eee47e3c1d7f01ac9093'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0026_001.markers.yaml, hash: 'sha256:332d267da31db7ad10ce22a84ee5a9b26305aa3d8ee59f7fcca76f206780ecae'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2629
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0026_T_001-0005c04.h.1
+    span:
+    - body
+    - 0
+    - 2629
+  label: 教王經開題
+  type: section
+  level: 2
+metadata:
+  title: 教王經開題
+  identifiers:
+    krp: KR6j0026
+    canon: T
+    vol: '61'
+    'no': '2222'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0026.xml
+  edition:
+    short: bkk
+hash: sha256:daa485bc25a937bf4cb26e7e0a9e9fb8400d8e268464f0b9a2b4bc95540a7c2a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

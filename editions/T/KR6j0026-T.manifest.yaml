@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6j0026/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0026/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0026_001-T.yaml, hash: 'sha256:cf3e1f923a79bfbbf1490db72ef4e646baa72561845886c002a61535cb2aaa56'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0026_001-T.markers.yaml, hash: 'sha256:d4aca73c1d5a22de2d5197a81936582f52720fd8d3b0846308d58cac2981eb07'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2629
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0026_T_001-0005c04.h.1
+    span:
+    - body
+    - 0
+    - 2629
+  label: 教王經開題
+  type: section
+  level: 2
+metadata:
+  title: 教王經開題
+  identifiers:
+    krp: KR6j0026
+    canon: T
+    vol: '61'
+    'no': '2222'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0026.xml
+  edition:
+    short: T
+hash: sha256:16845a688999d016abaa43ede9550ca546c4435ce5f03b49563fa97ab730cab9
